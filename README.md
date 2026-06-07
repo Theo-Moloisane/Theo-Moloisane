@@ -28,7 +28,6 @@ I'm passionate about data analytics, business intelligence, database development
 - SQL Server Management Studio (SSMS)
 - Power BI Desktop
 - Visual Studio Code
-- Git & GitHub
 
 📚 Currently Learning
 - Advanced SQL Development
