@@ -39,19 +39,24 @@ I'm passionate about data analytics, business intelligence, database development
 📂 **Featured Projects**
 
 📊 Business Intelligence Reporting System
+
 Developed interactive paginated reports using Power BI Report Builder and SQL Server.
 
 🎨 UX Website Redesign
+
 Conducted user research and created high-fidelity prototypes in Figma to improve usability and accessibility.
 
 🌐 Business Marketing Website
+
 Built a responsive multi-page website using HTML and CSS.
 
 🍳 Interactive Recipe Website
+
 Created a dynamic recipe application using HTML, CSS, and JavaScript with real-time search and filtering functionality.
 
 🌍 Languages
 English (Fluent)
+
 Setswana (Native)
 
 📫 Connect With Me
