@@ -55,6 +55,7 @@ Built a responsive multi-page website using HTML and CSS.
 Created a dynamic recipe application using HTML, CSS, and JavaScript with real-time search and filtering functionality.
 
 🌍 Languages
+
 English (Fluent)
 
 Setswana (Native)
