@@ -5,6 +5,7 @@
 I'm passionate about data analytics, business intelligence, database development, and UX design. I enjoy solving problems, working with data, and building solutions that improve user experiences.
 
 🚀 Skills
+
 **Data & Analytics**
 - Microsoft SQL Server
 - SQL Querying
