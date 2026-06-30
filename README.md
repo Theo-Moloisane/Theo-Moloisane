@@ -34,6 +34,7 @@ I'm passionate about data analytics, business intelligence, database development
 - Power BI Dashboard Design
 - Python Programming
 - IoT Development with ESP32
+- Raspberry Pi 
 
 📂 **Featured Projects**
 
